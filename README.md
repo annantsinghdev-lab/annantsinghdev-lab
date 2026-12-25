@@ -26,6 +26,12 @@ Drives Android devices over ADB, traces each failure to the right layer (app, fr
 
 `Python` `pytest` `UI Automator` `Espresso` `Perfetto` `GitHub Actions`
 
+### [Vera Bot](https://github.com/annantsinghdev-lab/vera-bot)
+
+A merchant messaging bot built for the magicpin AI Challenge. Code decides whether to message and rejects any number that isn't in the source facts. An LLM handles open-ended replies, with templates as the fallback.
+
+`Python` `FastAPI` `LLMs` `SQLite` `Docker`
+
 ## Tools I use
 
 | Area | Tools |
